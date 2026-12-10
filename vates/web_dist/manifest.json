@@ -1,0 +1,21 @@
+{
+  "name": "Vates — Local AI Oracle",
+  "short_name": "Vates",
+  "description": "Local-first AI chat and Hugging Face open-source LLM runner.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#111015",
+  "theme_color": "#6B2D7B",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "64x64",
+      "type": "image/svg+xml"
+    }
+  ]
+}

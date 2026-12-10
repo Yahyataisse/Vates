@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111015"/>
+      <stop offset="55%" stop-color="#1D1529"/>
+      <stop offset="100%" stop-color="#111015"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9A7214"/>
+      <stop offset="50%" stop-color="#E7C25D"/>
+      <stop offset="100%" stop-color="#9A7214"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8A3FA0" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#8A3FA0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+  <ellipse cx="600" cy="160" rx="480" ry="150" fill="url(#glow)"/>
+  <rect x="16" y="16" width="1168" height="288" rx="14" stroke="url(#gold)" stroke-opacity="0.45" stroke-width="1.5"/>
+  <!-- Subtle fluted Roman column motifs on left and right -->
+  <g stroke="#E0B84C" stroke-opacity="0.14" stroke-width="2">
+    <line x1="68" y1="42" x2="68" y2="278"/>
+    <line x1="82" y1="42" x2="82" y2="278"/>
+    <line x1="96" y1="42" x2="96" y2="278"/>
+    <line x1="1104" y1="42" x2="1104" y2="278"/>
+    <line x1="1118" y1="42" x2="1118" y2="278"/>
+    <line x1="1132" y1="42" x2="1132" y2="278"/>
+  </g>
+  <!-- Emblem on left-center -->
+  <g transform="translate(175, 86) scale(1.15)">
+    <circle cx="64" cy="64" r="56" fill="#14121B" stroke="url(#gold)" stroke-width="2.5"/>
+    <path d="M36 96 C22 79, 22 49, 38 30" stroke="url(#gold)" stroke-width="3" stroke-linecap="round"/>
+    <path d="M92 96 C106 79, 106 49, 90 30" stroke="url(#gold)" stroke-width="3" stroke-linecap="round"/>
+    <path d="M43 38 L64 88 L85 38" stroke="#F7F4EC" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M64 25 C69 33, 71 39, 64 47 C57 39, 59 33, 64 25 Z" fill="#E0B84C"/>
+  </g>
+  <!-- Title & Roman inscription -->
+  <text x="365" y="136" fill="#F7F4EC" font-family="Cinzel, Georgia, serif" font-size="72" font-weight="700" letter-spacing="14">VATES</text>
+  <line x1="365" y1="158" x2="1010" y2="158" stroke="url(#gold)" stroke-opacity="0.55" stroke-width="1.5"/>
+  <text x="365" y="196" fill="#E0B84C" font-family="Inter, system-ui, sans-serif" font-size="19" font-weight="600" letter-spacing="4">VOX LOCALIS · RATIO LIBERA</text>
+  <text x="365" y="232" fill="#CFC9BE" font-family="Inter, system-ui, sans-serif" font-size="20">Local-First AI Oracle · Hardware-Aware Hugging Face Models · Web &amp; Terminal</text>
+  <text x="365" y="268" fill="#9E96A8" font-family="JetBrains Mono, monospace" font-size="14">SPQR · MMXXVI · 100% OFFLINE INFERENCE · OPENAI-COMPATIBLE API</text>
+</svg>

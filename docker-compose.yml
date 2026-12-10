@@ -1,0 +1,18 @@
+services:
+  vates:
+    build: .
+    container_name: vates
+    ports:
+      - "127.0.0.1:8420:8420"
+    volumes:
+      - vates_data:/data/vates
+    environment:
+      - VATES_HOME=/data/vates
+      - VATES_HOST=0.0.0.0
+      - VATES_PORT=8420
+      - VATES_BACKEND=auto
+      # - HF_TOKEN=${HF_TOKEN:-}
+    restart: unless-stopped
+
+volumes:
+  vates_data:

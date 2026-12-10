@@ -1,0 +1,107 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --vates-bg: #F7F4EC;
+  --vates-surface: #EFEAE0;
+  --vates-card: #FAF8F3;
+  --vates-border: #DDD4C2;
+  --vates-ink: #1B1922;
+  --vates-muted: #5F5A6A;
+  --vates-accent: #6B2D7B;
+  --vates-gold: #B3881E;
+}
+
+.dark {
+  --vates-bg: #111015;
+  --vates-surface: #17151F;
+  --vates-card: #1C1A26;
+  --vates-border: #2D283C;
+  --vates-ink: #F4EFE4;
+  --vates-muted: #9E96AC;
+  --vates-accent: #9D5BB2;
+  --vates-gold: #E0B84C;
+}
+
+body {
+  background-color: var(--vates-bg);
+  color: var(--vates-ink);
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+.roman-border {
+  border-color: var(--vates-border);
+}
+
+.roman-divider {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(224, 184, 76, 0.45) 50%,
+    transparent 100%
+  );
+}
+
+.roman-glow {
+  box-shadow: 0 0 36px -12px rgba(138, 63, 160, 0.35);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(157, 91, 178, 0.32);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(224, 184, 76, 0.5);
+}
+
+/* Syntax highlighting base adjustments inside markdown */
+.vates-prose pre {
+  margin: 0.75rem 0;
+  border-radius: 0.75rem;
+  overflow-x: auto;
+  background: #14121b !important;
+  color: #f4efe4;
+  padding: 0.9rem 1rem;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 0.84rem;
+}
+
+.vates-prose code:not(pre code) {
+  background: rgba(138, 63, 160, 0.14);
+  padding: 0.15rem 0.4rem;
+  border-radius: 0.35rem;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 0.85em;
+}
+
+.hljs-keyword,
+.hljs-selector-tag {
+  color: #d694ef;
+}
+.hljs-string,
+.hljs-attr {
+  color: #e8c973;
+}
+.hljs-number,
+.hljs-literal {
+  color: #7cc4fa;
+}
+.hljs-comment {
+  color: #7b758a;
+  font-style: italic;
+}
+.hljs-title,
+.hljs-function {
+  color: #f4efe4;
+  font-weight: 600;
+}

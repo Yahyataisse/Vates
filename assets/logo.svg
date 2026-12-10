@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="vates-purple" x1="16" y1="16" x2="112" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8A3FA0"/>
+      <stop offset="100%" stop-color="#4A1B59"/>
+    </linearGradient>
+    <linearGradient id="vates-gold" x1="28" y1="20" x2="100" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2D27A"/>
+      <stop offset="50%" stop-color="#D4A638"/>
+      <stop offset="100%" stop-color="#9A7214"/>
+    </linearGradient>
+  </defs>
+  <!-- Roman circular tablet -->
+  <circle cx="64" cy="64" r="60" fill="#14121B" stroke="url(#vates-gold)" stroke-width="2.5"/>
+  <circle cx="64" cy="64" r="52" fill="url(#vates-purple)" fill-opacity="0.24" stroke="url(#vates-gold)" stroke-opacity="0.35" stroke-width="1"/>
+  <!-- Left & Right stylized laurel arcs -->
+  <path d="M36 96 C22 79, 22 49, 38 30" stroke="url(#vates-gold)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M92 96 C106 79, 106 49, 90 30" stroke="url(#vates-gold)" stroke-width="3" stroke-linecap="round"/>
+  <!-- Laurel leaves (left) -->
+  <path d="M29 78 C21 75, 20 67, 27 64 C32 69, 32 74, 29 78 Z" fill="url(#vates-gold)"/>
+  <path d="M26 61 C19 56, 20 48, 28 46 C31 52, 30 57, 26 61 Z" fill="url(#vates-gold)"/>
+  <path d="M32 43 C27 36, 30 29, 37 29 C38 35, 36 40, 32 43 Z" fill="url(#vates-gold)"/>
+  <!-- Laurel leaves (right) -->
+  <path d="M99 78 C107 75, 108 67, 101 64 C96 69, 96 74, 99 78 Z" fill="url(#vates-gold)"/>
+  <path d="M102 61 C109 56, 108 48, 100 46 C97 52, 98 57, 102 61 Z" fill="url(#vates-gold)"/>
+  <path d="M96 43 C101 36, 98 29, 91 29 C90 35, 92 40, 96 43 Z" fill="url(#vates-gold)"/>
+  <!-- Classical V / Oracle Arch & Flame -->
+  <path d="M43 38 L64 88 L85 38" stroke="#F7F4EC" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M43 38 L64 88 L85 38" stroke="url(#vates-gold)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M64 25 C69 33, 71 39, 64 47 C57 39, 59 33, 64 25 Z" fill="url(#vates-gold)"/>
+  <!-- Pedestal bar -->
+  <line x1="48" y1="98" x2="80" y2="98" stroke="url(#vates-gold)" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
