@@ -13,7 +13,9 @@
 <h3 align="center">
   <em>Vox Localis, Ratio Libera</em> — Local-first Roman-inspired AI chat &amp; Hugging Face runtime for open-source LLMs.
 </h3>
-
+<p align="center">
+  <img src="assets/screenshots.jpeg" alt="Vates Banner — Vox Localis, Ratio Libera" width="100%" />
+</p>
 ---
 
 ## Why Vates?
@@ -300,4 +302,5 @@ See [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), and the deve
 Released under the **[MIT License](LICENSE)**.
 
 Created by **Yahya Taisse** · *Vox Localis, Ratio Libera*.
+# Vates
 # Vates
